@@ -1,0 +1,10 @@
+# Split the control site and the payment site.
+# Both names below are placeholders.
+
+admin.example.com {
+	reverse_proxy 127.0.0.1:8081
+}
+
+pay.example.com {
+	reverse_proxy 127.0.0.1:8082
+}
