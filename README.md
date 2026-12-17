@@ -23,4 +23,4 @@ node examples/demo.mjs
 
 ## 正式系统
 
-独享库和定制部署不在这个仓库里。联系方式等统一说明页开放后再写进来。
+独享库和定制部署不在这个仓库里。联系方式见 https://ixnode-pay.github.io/ixnode-platform-overview/ 。换号只改那一页。
