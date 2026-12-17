@@ -1,0 +1,11 @@
+{
+  "name": "pg-ledger-rls-blueprint",
+  "private": true,
+  "description": "Small PostgreSQL ledger examples: integer cents, monthly partitions, row security, and a fixed lock order.",
+  "scripts": {
+    "demo": "node examples/demo.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
